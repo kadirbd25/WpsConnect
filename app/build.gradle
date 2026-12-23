@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace 'com.example.wpsconnect'
-    compileSdk 28
+    compileSdk 33
 
     defaultConfig {
         applicationId "com.example.wpsconnect"
         minSdk 26
-        targetSdk 28
+        targetSdk 33
         versionCode 1
         versionName "1.0"
     }
